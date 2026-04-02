@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "outline": "#727876",
+              "surface-tint": "#49645f",
+              "on-secondary-container": "#636262",
+              "inverse-primary": "#b0cdc6",
+              "secondary-fixed-dim": "#c7c6c6",
+              "inverse-surface": "#2f3130",
+              "background": "#f9f9f7",
+              "primary": "#001411",
+              "error": "#ba1a1a",
+              "on-secondary-fixed-variant": "#464747",
+              "surface-container": "#eeeeec",
+              "tertiary-fixed": "#ffdbd0",
+              "on-primary-fixed-variant": "#314c47",
+              "on-primary-fixed": "#04201c",
+              "tertiary": "#1f0b05",
+              "surface-bright": "#f9f9f7",
+              "error-container": "#ffdad6",
+              "on-error-container": "#93000a",
+              "on-tertiary-fixed": "#2c150e",
+              "tertiary-fixed-dim": "#e8bdb0",
+              "surface": "#f9f9f7",
+              "surface-dim": "#dadad8",
+              "surface-variant": "#e2e3e1",
+              "surface-container-low": "#f4f4f2",
+              "on-secondary-fixed": "#1b1c1c",
+              "primary-fixed-dim": "#b0cdc6",
+              "primary-fixed": "#cbe9e2",
+              "on-background": "#1a1c1b",
+              "secondary-container": "#e1dfdf",
+              "on-surface-variant": "#414846",
+              "on-tertiary-fixed-variant": "#5e4036",
+              "primary-container": "#0f2a26",
+              "on-error": "#ffffff",
+              "on-secondary": "#ffffff",
+              "on-tertiary": "#ffffff",
+              "secondary": "#5e5e5e",
+              "surface-container-lowest": "#ffffff",
+              "on-surface": "#1a1c1b",
+              "tertiary-container": "#381f17",
+              "on-tertiary-container": "#aa8479",
+              "on-primary-container": "#77928d",
+              "on-primary": "#ffffff",
+              "outline-variant": "#c1c8c5",
+              "surface-container-high": "#e8e8e6",
+              "secondary-fixed": "#e4e2e2",
+              "inverse-on-surface": "#f1f1ef",
+              "surface-container-highest": "#e2e3e1"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Manrope', sans-serif;
+            background-color: #f9f9f7;
+            color: #1a1c1b;
+        }
+        .editorial-shadow {
+            box-shadow: 0 20px 40px rgba(26, 28, 27, 0.06);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background overflow-hidden">
+<!-- TopNavBar (Shared Component) -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-emerald-950/80 backdrop-blur-xl shadow-[0_20px_40px_rgba(0,20,17,0.06)]">
+<div class="flex justify-between items-center px-8 py-6 w-full max-w-screen-2xl mx-auto">
+<div class="font-serif text-2xl font-bold tracking-tighter text-emerald-950 dark:text-emerald-50">
+                Atelier
+            </div>
+<div class="hidden md:flex gap-10 items-center">
+<a class="font-serif tracking-tight text-lg text-emerald-950/60 dark:text-emerald-50/60 hover:text-emerald-950 dark:hover:text-emerald-50 transition-colors" href="#">Collections</a>
+<a class="font-serif tracking-tight text-lg text-emerald-950/60 dark:text-emerald-50/60 hover:text-emerald-950 dark:hover:text-emerald-50 transition-colors" href="#">New Arrivals</a>
+<a class="font-serif tracking-tight text-lg text-emerald-950/60 dark:text-emerald-50/60 hover:text-emerald-950 dark:hover:text-emerald-50 transition-colors" href="#">Archive</a>
+<a class="font-serif tracking-tight text-lg text-emerald-950/60 dark:text-emerald-50/60 hover:text-emerald-950 dark:hover:text-emerald-50 transition-colors" href="#">Journal</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="hover:opacity-80 transition-all duration-300 scale-95 duration-200 ease-in-out">
+<span class="material-symbols-outlined text-emerald-950 dark:text-emerald-50">shopping_bag</span>
+</button>
+<button class="hover:opacity-80 transition-all duration-300 scale-95 duration-200 ease-in-out">
+<span class="material-symbols-outlined text-emerald-950 dark:text-emerald-50">person</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content Background (Visual Context) -->
+<main class="min-h-screen pt-32 px-8 max-w-screen-2xl mx-auto">
+<div class="grid grid-cols-12 gap-8 opacity-40 select-none">
+<div class="col-span-8">
+<div class="h-[600px] bg-surface-container-low rounded-lg overflow-hidden">
+<img alt="Fashion model" class="w-full h-full object-cover" data-alt="Editorial fashion photography of a model in a high-end minimalist atelier setting with soft natural light and neutral tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8QevbscaN23bLODJEWxYFzGeDi5133LohU5js4SQdPM28Fq4FkENj2TaC0fUz0pv63R0Q2fpuz4nICL1jaSRoUTsUWn83eKN6TKIQbHJo1wu8GJd6L4_ojr80Z520zWCjAlBQCiDqXWVXrWLRdV3UIakgy5UtYzM94sEGOLcBAGMi2HpThXf0Bwu4fHLHX89q00a9cT62XCjdj9ZceepiMRk_W2fcL6m3bJCtJZoaXV9R0gAl5lcCe-Uhm9VeTVtI84jSzec33g"/>
+</div>
+<div class="mt-8">
+<h1 class="font-headline text-5xl tracking-tight text-primary">The Autumn Collection</h1>
+<p class="font-body text-lg mt-4 max-w-xl leading-relaxed">Discover a curated selection of artisanal garments designed for the intentional wardrobe. Crafted with sustainable materials and timeless silhouettes.</p>
+</div>
+</div>
+<div class="col-span-4 space-y-8">
+<div class="h-80 bg-surface-container-low rounded-lg"></div>
+<div class="h-80 bg-surface-container-low rounded-lg"></div>
+</div>
+</div>
+</main>
+<!-- Cart Overlay Backdrop -->
+<div class="fixed inset-0 bg-primary/20 backdrop-blur-sm z-[60] flex justify-end">
+<!-- Cart Drawer -->
+<div class="w-full max-w-md bg-surface-bright h-full editorial-shadow flex flex-col relative">
+<!-- Header -->
+<div class="px-8 pt-10 pb-6 flex items-center justify-between">
+<div class="flex items-baseline gap-3">
+<h2 class="font-headline text-2xl font-bold tracking-tight text-primary">Cart</h2>
+<span class="font-label text-sm text-on-surface-variant tracking-wider uppercase">3 Items</span>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-primary">close</span>
+</button>
+</div>
+<!-- Free Shipping Progress -->
+<div class="px-8 pb-8">
+<div class="bg-surface-container-low p-5 rounded-lg">
+<div class="flex justify-between items-center mb-3">
+<p class="font-body text-sm font-medium">You are <span class="text-primary font-bold">$45.00</span> away from free shipping</p>
+</div>
+<div class="w-full h-1.5 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[70%]"></div>
+</div>
+</div>
+</div>
+<!-- Cart Items (Scrollable) -->
+<div class="flex-1 overflow-y-auto px-8 space-y-8 pb-8">
+<!-- Item 1 -->
+<div class="flex gap-4 items-start">
+<div class="w-24 h-32 bg-surface-container-low rounded overflow-hidden flex-shrink-0">
+<img alt="Wool Coat" class="w-full h-full object-cover" data-alt="Close up of a premium charcoal wool coat with high quality texture and minimalist tailoring details" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdky4eCc3Ldd5mdwH3FwgVJSXfd3hvqn9ULu4Mhsv1Upxkw7MBXr-rwSKgs_mUqIUlKXRtl6togHSazkA6UjWY6LkDyxasKMhSPm7cEp_dZW4tlNbgo-u_UHPIUmtI9QOLh-F7nRFsCnz_kg4I6tm6fcNWnPr9QJg5c4Ddtg6sy5eSJGA-PNXsIVvWJL81kar2FoJJG9RTfaEiRvP5o9MdlquY31EmDTjProVPLm3V2bWuhwxbHQnO09E99GArWksCKhRqv7kXjg"/>
+</div>
+<div class="flex-1 flex flex-col h-32 justify-between">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-headline text-lg text-primary leading-tight">Sculpted Wool Coat</h3>
+<button class="text-on-surface-variant hover:text-error transition-colors">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+<p class="font-body text-xs text-on-surface-variant mt-1 uppercase tracking-widest">Charcoal / Large</p>
+</div>
+<div class="flex justify-between items-end">
+<div class="flex items-center border border-outline-variant/30 rounded-md overflow-hidden">
+<button class="px-3 py-1 hover:bg-surface-container transition-colors">-</button>
+<span class="px-3 py-1 font-label text-sm border-x border-outline-variant/30">1</span>
+<button class="px-3 py-1 hover:bg-surface-container transition-colors">+</button>
+</div>
+<span class="font-label text-base font-semibold text-primary">$450.00</span>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex gap-4 items-start">
+<div class="w-24 h-32 bg-surface-container-low rounded overflow-hidden flex-shrink-0">
+<img alt="Silk Shirt" class="w-full h-full object-cover" data-alt="Detail of a minimalist ivory silk blouse with elegant draping and soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeRS-SG5wRb8uvqcbGJwJ7YT01PzupnjxWtzhYO7mhuUkmBptdymigB2YAZcX5T7rQic031EKiQsyxirgLqYhLzCKRidaNPOZkTnxQgoHZOZGFjqKuEf92tw9AKfVjCIccjqH3WpMFyhy5jbEpeZKIfw0nMdeUrGtXo3bV_ilebvf4BOMUfgckTY4tJwm-sJkOUGwtBRj1wKnQexIrPPoUbq-J5f2gqxrxlV5Ye8nyRfIi_eD4A4Me51lyaWC8snmEtv2h-9sBXg"/>
+</div>
+<div class="flex-1 flex flex-col h-32 justify-between">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-headline text-lg text-primary leading-tight">Bias-Cut Silk Shirt</h3>
+<button class="text-on-surface-variant hover:text-error transition-colors">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+<p class="font-body text-xs text-on-surface-variant mt-1 uppercase tracking-widest">Ivory / Medium</p>
+</div>
+<div class="flex justify-between items-end">
+<div class="flex items-center border border-outline-variant/30 rounded-md overflow-hidden">
+<button class="px-3 py-1 hover:bg-surface-container transition-colors">-</button>
+<span class="px-3 py-1 font-label text-sm border-x border-outline-variant/30">1</span>
+<button class="px-3 py-1 hover:bg-surface-container transition-colors">+</button>
+</div>
+<span class="font-label text-base font-semibold text-primary">$210.00</span>
+</div>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="flex gap-4 items-start">
+<div class="w-24 h-32 bg-surface-container-low rounded overflow-hidden flex-shrink-0">
+<img alt="Indigo Denim" class="w-full h-full object-cover" data-alt="Raw indigo Japanese denim jeans folded on a wooden surface showing high quality stitching and texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHav_VcX6HSG_dA-gpUqg_VwSvHJuxpYvSC5_MWsNNV-0lUW8bJnx5rpebTqeVIlYm_bqIOChEbZ-FysMcFqzY_juLbC1QdbK5-6dejTzVFG9QYkVH9GuuVMlNoh8E1I-plYjWoSMi7mGzhSieexxMGyolOsqZz4C1KIQwdm7ciDVeNAPpVxuvWzWuewzUVSVWipMKHnUGGJMLgEqylqMT3X_gDYZtuMv1dmwO5lq8W9QJECk2AMUB-zRre7woFQXnk48RtQyQGA"/>
+</div>
+<div class="flex-1 flex flex-col h-32 justify-between">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-headline text-lg text-primary leading-tight">Japanese Raw Denim</h3>
+<button class="text-on-surface-variant hover:text-error transition-colors">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+<p class="font-body text-xs text-on-surface-variant mt-1 uppercase tracking-widest">Indigo / 32</p>
+</div>
+<div class="flex justify-between items-end">
+<div class="flex items-center border border-outline-variant/30 rounded-md overflow-hidden">
+<button class="px-3 py-1 hover:bg-surface-container transition-colors">-</button>
+<span class="px-3 py-1 font-label text-sm border-x border-outline-variant/30">1</span>
+<button class="px-3 py-1 hover:bg-surface-container transition-colors">+</button>
+</div>
+<span class="font-label text-base font-semibold text-primary">$185.00</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer / Checkout -->
+<div class="p-8 bg-surface-container-low border-t border-outline-variant/10">
+<div class="space-y-3 mb-8">
+<div class="flex justify-between text-on-surface-variant font-body">
+<span>Subtotal</span>
+<span>$845.00</span>
+</div>
+<div class="flex justify-between text-on-surface-variant font-body">
+<span>Shipping</span>
+<span class="italic">Calculated at checkout</span>
+</div>
+<div class="flex justify-between text-primary font-headline text-xl font-bold pt-2 border-t border-outline-variant/20">
+<span>Total</span>
+<span>$845.00</span>
+</div>
+</div>
+<button class="w-full py-5 bg-gradient-to-r from-primary to-primary-container text-on-primary font-label font-bold tracking-[0.2em] rounded-lg shadow-lg hover:-translate-y-0.5 transition-all duration-300 active:translate-y-0 uppercase">
+                    Checkout Now
+                </button>
+<p class="text-center mt-6">
+<a class="font-label text-xs text-on-surface-variant uppercase tracking-widest hover:text-primary transition-colors border-b border-primary/20 pb-0.5" href="#">Continue Shopping</a>
+</p>
+</div>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "outline": "#727876",
+              "surface-tint": "#49645f",
+              "on-secondary-container": "#636262",
+              "inverse-primary": "#b0cdc6",
+              "secondary-fixed-dim": "#c7c6c6",
+              "inverse-surface": "#2f3130",
+              "background": "#f9f9f7",
+              "primary": "#001411",
+              "error": "#ba1a1a",
+              "on-secondary-fixed-variant": "#464747",
+              "surface-container": "#eeeeec",
+              "tertiary-fixed": "#ffdbd0",
+              "on-primary-fixed-variant": "#314c47",
+              "on-primary-fixed": "#04201c",
+              "tertiary": "#1f0b05",
+              "surface-bright": "#f9f9f7",
+              "error-container": "#ffdad6",
+              "on-error-container": "#93000a",
+              "on-tertiary-fixed": "#2c150e",
+              "tertiary-fixed-dim": "#e8bdb0",
+              "surface": "#f9f9f7",
+              "surface-dim": "#dadad8",
+              "surface-variant": "#e2e3e1",
+              "surface-container-low": "#f4f4f2",
+              "on-secondary-fixed": "#1b1c1c",
+              "primary-fixed-dim": "#b0cdc6",
+              "primary-fixed": "#cbe9e2",
+              "on-background": "#1a1c1b",
+              "secondary-container": "#e1dfdf",
+              "on-surface-variant": "#414846",
+              "on-tertiary-fixed-variant": "#5e4036",
+              "primary-container": "#0f2a26",
+              "on-error": "#ffffff",
+              "on-secondary": "#ffffff",
+              "on-tertiary": "#ffffff",
+              "secondary": "#5e5e5e",
+              "surface-container-lowest": "#ffffff",
+              "on-surface": "#1a1c1b",
+              "tertiary-container": "#381f17",
+              "on-tertiary-container": "#aa8479",
+              "on-primary-container": "#77928d",
+              "on-primary": "#ffffff",
+              "outline-variant": "#c1c8c5",
+              "surface-container-high": "#e8e8e6",
+              "secondary-fixed": "#e4e2e2",
+              "inverse-on-surface": "#f1f1ef",
+              "surface-container-highest": "#e2e3e1"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        font-family: 'Manrope', sans-serif;
+        background-color: #f9f9f7;
+        color: #1a1c1b;
+      }
+      .font-serif { font-family: 'Noto Serif', serif; }
+      .glass-nav {
+        background-color: rgba(255, 255, 255, 0.8);
+        backdrop-filter: blur(12px);
+      }
+    </style>
+</head>
+<body class="bg-background text-on-background selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-emerald-950/80 backdrop-blur-xl shadow-[0_20px_40px_rgba(0,20,17,0.06)]">
+<div class="flex justify-between items-center px-8 py-6 w-full max-w-screen-2xl mx-auto">
+<div class="font-serif text-2xl font-bold tracking-tighter text-emerald-950 dark:text-emerald-50">Atelier</div>
+<div class="hidden md:flex items-center space-x-10">
+<a class="font-serif tracking-tight text-lg text-emerald-950 dark:text-emerald-200 border-b-2 border-emerald-900 dark:border-emerald-200 pb-1" href="#">Collections</a>
+<a class="font-serif tracking-tight text-lg text-emerald-950/60 dark:text-emerald-50/60 hover:text-emerald-950 dark:hover:text-emerald-50 transition-colors" href="#">New Arrivals</a>
+<a class="font-serif tracking-tight text-lg text-emerald-950/60 dark:text-emerald-50/60 hover:text-emerald-950 dark:hover:text-emerald-50 transition-colors" href="#">Archive</a>
+<a class="font-serif tracking-tight text-lg text-emerald-950/60 dark:text-emerald-50/60 hover:text-emerald-950 dark:hover:text-emerald-50 transition-colors" href="#">Journal</a>
+</div>
+<div class="flex items-center space-x-6">
+<button class="hover:opacity-80 transition-all duration-300 scale-95 duration-200 ease-in-out">
+<span class="material-symbols-outlined text-emerald-950 dark:text-emerald-50" data-icon="shopping_bag">shopping_bag</span>
+</button>
+<button class="hover:opacity-80 transition-all duration-300 scale-95 duration-200 ease-in-out">
+<span class="material-symbols-outlined text-emerald-950 dark:text-emerald-50" data-icon="person">person</span>
+</button>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[972px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Editorial fashion photography" class="w-full h-full object-cover" data-alt="Editorial fashion shot of a woman in high-end minimalist linen clothing standing against a Brutalist concrete wall in soft morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCIjz6pt16M4AAw3UOPYqq4jcpqujba3Y1pxgCrRK3NL5zclbbKKHU0D3UFXeSihJ_ljI9X3_NeoktImXjEZAiE0vdWnonvJKCKse9ilra5KPb--C5QqiZFzetskDAah0oWh7kQwvk5sqZsEWgcwxMyTqIyKOKa1coGU8xhjAoI-hmf5MV_wJJY4N3416nIllptF5yT-C4vaxU9sEkQhld3QvFdMQe5VSxdSyDv-BboWpROaXeNU3MhD80WINhbi-EhIZtwZ1cbQ"/>
+<div class="absolute inset-0 bg-primary/5"></div>
+</div>
+<div class="relative z-10 max-w-screen-2xl mx-auto px-8 w-full">
+<div class="max-w-2xl">
+<span class="font-label text-xs tracking-[0.2em] text-primary/60 mb-6 block uppercase">Spring / Summer 2024</span>
+<h1 class="font-serif text-6xl md:text-8xl leading-[1.1] text-primary tracking-tight mb-8">
+                        The Art of <br/><i class="font-normal italic">Presence</i>
+</h1>
+<p class="font-body text-xl text-on-surface-variant leading-relaxed mb-12 max-w-lg">
+                        A curated dialogue between architectural form and natural fibers. Discover the new collection of essentials designed for the intentional life.
+                    </p>
+<div class="flex items-center space-x-8">
+<button class="px-10 py-5 bg-gradient-to-r from-primary to-primary-container text-on-primary rounded-lg font-label text-sm tracking-widest hover:-translate-y-1 transition-transform duration-300 shadow-xl">
+                            EXPLORE COLLECTION
+                        </button>
+<button class="font-label text-sm tracking-widest text-primary flex items-center group">
+                            VIEW FILM
+                            <span class="ml-3 h-[1px] w-8 bg-primary/30 group-hover:w-12 transition-all duration-300"></span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Curated Collections (Sanity Powered Bento Grid) -->
+<section class="py-32 bg-surface">
+<div class="max-w-screen-2xl mx-auto px-8">
+<div class="flex justify-between items-end mb-20">
+<div>
+<h2 class="font-serif text-4xl text-primary mb-4 tracking-tight">Curated Stories</h2>
+<p class="text-on-surface-variant font-body">Refined selections from our creative studio.</p>
+</div>
+<a class="text-primary font-label text-sm border-b border-primary/20 pb-1 hover:border-primary transition-colors" href="#">VIEW ALL SERIES</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 h-[800px]">
+<!-- Large Feature -->
+<div class="md:col-span-7 relative group overflow-hidden rounded-xl bg-surface-container-low">
+<img alt="Collection Image" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close up of high quality textured wool fabric in neutral tones with dramatic shadows and light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLJc2VfOwUJq2TQWF2CV70vTkdr7ofJkuHiWubqJjLP-f-IGYQI-n80Gl0lkkbEXJtPo4uBlKg-jOFVQwzqw1v2Kqh4vl2ONn4Ldg7SR01BvgKJ_r8LFIbu_aNWDNJdPVqFQPS5lOVI8WCHmIP1LifJCBftb922h_C35JrsMKyZOyjvl0upVXW4eKJ42ie74eh0d8rzXRQb4Ij8Ug3WXaG2-W4_LK7Xa1bLgz3AU6So_1mFVTDk_FcHSEFBUeAsnSyUbMvW6gFfQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent opacity-60"></div>
+<div class="absolute bottom-10 left-10 text-white">
+<h3 class="font-serif text-3xl mb-2">The Linen Edit</h3>
+<p class="font-body text-sm opacity-90 mb-6">Sustainable fibers, sculptural silhouettes.</p>
+<button class="px-6 py-3 border border-white/30 backdrop-blur-md rounded-lg text-xs tracking-widest hover:bg-white hover:text-primary transition-colors">SHOP THE SERIES</button>
+</div>
+</div>
+<!-- Right Stack -->
+<div class="md:col-span-5 grid grid-rows-2 gap-8">
+<div class="relative group overflow-hidden rounded-xl bg-surface-container-low">
+<img alt="Archive Series" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="High end interior boutique with minimalist wooden shelving and warm ambient lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAGIBe6Iwia3qDktahq4Gb1vNvVs_zl6-IPBszjbK3SH2iJ2WgQkADKGh7xAkdFs1EnVcstjWJj3c6BrrXA9cyJZe9_kSiq0fK_lRPzy_5b7HjAa3hgr_5bJYAcp9FY55ysRDW_2JQpMk8TngNv-i0NCl7cZEHS7q2s6nZD9d_wX3aKi-9cCeJqX_VypQakoMGuc5OK4CVWbH-OBOomw1wS7E0iIBEt-lVg3zUjouFUBKzorRtMDn2-gZTk_ujbrmMYC6dz8Desw"/>
+<div class="absolute inset-0 bg-primary/10 group-hover:bg-transparent transition-colors"></div>
+<div class="absolute inset-0 p-8 flex flex-col justify-end">
+<h3 class="font-serif text-2xl text-white mb-1">Archive 01</h3>
+<p class="font-body text-xs text-white/80 tracking-widest uppercase">Limited Release</p>
+</div>
+</div>
+<div class="relative group overflow-hidden rounded-xl bg-surface-container-low">
+<img alt="Lifestyle Collection" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Artistic still life of artisan ceramics and a single branch in a tall glass vase" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDX-cDyjUJ920TRHTFCCruh5_2Ug433ga_GLDZQt4rIxh_MRmgUtDDCVDW-sR3nZYlDIj1x8l6mOS_rib8Eot0rK1poEkOGsASfEKscXbDD4UA2CRglnWcArnjwgMH-O9bLqkEguffwdnyA2xIiSlw-nujvg-NSo6ElGatHbCGuLr-cRuRfoctAwjgYUH8bc9Q3nnVd9_oO6BeEoP9raqwwbzs0yTYwIklxCdCskJD7tTaWpVayDiECkFI0brWWKbYqkKUnlfFcyA"/>
+<div class="absolute inset-0 bg-primary/20 group-hover:bg-transparent transition-colors"></div>
+<div class="absolute inset-0 p-8 flex flex-col justify-end">
+<h3 class="font-serif text-2xl text-white mb-1">Modern Objects</h3>
+<p class="font-body text-xs text-white/80 tracking-widest uppercase">For the Home</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Products (Shopify Carousel Logic) -->
+<section class="py-32 bg-surface-container-low">
+<div class="max-w-screen-2xl mx-auto px-8">
+<div class="flex justify-between items-center mb-16">
+<h2 class="font-serif text-4xl text-primary tracking-tight">Essential Pieces</h2>
+<div class="flex space-x-4">
+<button class="w-12 h-12 rounded-full border border-primary/10 flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-12 h-12 rounded-full border border-primary/10 flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12">
+<!-- Product 1 -->
+<div class="group">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container-lowest p-3 mb-6">
+<img alt="Product Image" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Minimalist beige trench coat on a simple wooden hanger against a white wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaGtEo5iGz0HoNGEAKEIdDp8RC5eG4L3JXkYweKYpqK4X1XeyFleAyY0ezZIMpTqcR50r9Z3H7y8nFD1auQt74Lt3QMR4hv6DDNqNYH0Y_VhPvAmrM3gEzM5Lb4aJ-wuOqEoJyzG6rwE4cQzB58pQAj8B7V8Bu32n7BsxboI4eFw15yiuHU3np5UgqdKQP9ITNR5Wfj_5m9b93u-dDHtJZtht4JkhhkET94XbaEwjIvMer64FitBQ0hojNv7iKn8CR8wB5ezPsig"/>
+<div class="absolute top-6 right-6 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="bg-white p-2 rounded-full shadow-lg">
+<span class="material-symbols-outlined text-primary" data-icon="favorite">favorite</span>
+</button>
+</div>
+<button class="absolute bottom-6 inset-x-6 py-4 bg-primary text-white text-[10px] tracking-[0.2em] opacity-0 group-hover:opacity-100 translate-y-4 group-hover:translate-y-0 transition-all duration-300">
+                                ADD TO BAG
+                            </button>
+</div>
+<h4 class="font-serif text-lg text-primary mb-1">Sculpted Linen Trench</h4>
+<p class="font-label text-sm text-on-surface-variant">$480.00</p>
+</div>
+<!-- Product 2 -->
+<div class="group">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container-lowest p-3 mb-6">
+<img alt="Product Image" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Close up of a luxury leather handbag in charcoal grey with gold hardware" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqaoBGycqGYxch8LfuJKpKrYOOdezq_fbDGgClOx-_YS8TiNf_zlRl4prFyoH6TLt2O4NhWLpbiE7v8lAC7xq4ajvWOeWYdkScpebxCRCfSlAhjTGrxGhWjAbG8FJGG5pteDHKVbeSATV3VH7UxCYBNgaDdSYOK5hdscEA_YI_PcpX0wsTtAcRvLbXoXn_1ni6oVyu5fgHWDioOL8A5WaUvZkiPmzPQGz2xicNaykUlso_2wTEwraL68xhEmxFl6-vr8EHDKl1BQ"/>
+<button class="absolute bottom-6 inset-x-6 py-4 bg-primary text-white text-[10px] tracking-[0.2em] opacity-0 group-hover:opacity-100 translate-y-4 group-hover:translate-y-0 transition-all duration-300">
+                                ADD TO BAG
+                            </button>
+</div>
+<h4 class="font-serif text-lg text-primary mb-1">Atelier Tote</h4>
+<p class="font-label text-sm text-on-surface-variant">$620.00</p>
+</div>
+<!-- Product 3 -->
+<div class="group">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container-lowest p-3 mb-6">
+<img alt="Product Image" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Detail of high quality pleated silk trousers in a cream color" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrauBBvic923ODzu8qZeJlr6T5YV547QMe50xbSTdNPmgu4ej5yKY3HkR_iSus3cwxTQq5wrGGQbAt2szEBarkdp-FuxEZ2F1O-WoZiRoEm75_GhGM2Pm5xCPt4jLtGt7oWLxLr8fnMgJt_m7doxf4i1bEIu_HIrTtGJFPJDdhXpKPMD0fpu2ZES1XiUiZVYXlTwnXtxgRQn5bTVekj7aOa-GWWhr2K4Sa4vRbe-NoGN4xdj040LRok6fyr7KP77BdeQ5JQnXECQ"/>
+<button class="absolute bottom-6 inset-x-6 py-4 bg-primary text-white text-[10px] tracking-[0.2em] opacity-0 group-hover:opacity-100 translate-y-4 group-hover:translate-y-0 transition-all duration-300">
+                                ADD TO BAG
+                            </button>
+</div>
+<h4 class="font-serif text-lg text-primary mb-1">Pleated Silk Trousers</h4>
+<p class="font-label text-sm text-on-surface-variant">$340.00</p>
+</div>
+<!-- Product 4 -->
+<div class="group">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container-lowest p-3 mb-6">
+<img alt="Product Image" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Modern organic-shaped gold hoop earrings on a marble surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfeZumUY1riURV745_kbMiRoOWiSUur7ysyX-i8Zue_ttQsyuY0nTMbB1Cm-mzlD2obIkk2ttAWMC1MRypDOiQWodfEhIfGC-R8xPh1glmUawIPYBqRLmNUpzuT9DpD-ByDbVaf8J2aqSbMb0U-iRc9rPKVxFFjDuD70XDejSF3RF_Ddbsi-q9Mkak4peF-CZproUimAflOK9uw0KF2CWI7lavr2siekgLsDiF1iw73q_Npu_Y00G4DHjQ8_LG4Txn2OC_gMhUrg"/>
+<button class="absolute bottom-6 inset-x-6 py-4 bg-primary text-white text-[10px] tracking-[0.2em] opacity-0 group-hover:opacity-100 translate-y-4 group-hover:translate-y-0 transition-all duration-300">
+                                ADD TO BAG
+                            </button>
+</div>
+<h4 class="font-serif text-lg text-primary mb-1">Solid Brass Hoops</h4>
+<p class="font-label text-sm text-on-surface-variant">$180.00</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter Section -->
+<section class="py-40 bg-white">
+<div class="max-w-4xl mx-auto px-8 text-center">
+<span class="font-label text-xs tracking-[0.3em] text-primary/40 mb-8 block uppercase">The Journal</span>
+<h2 class="font-serif text-5xl text-primary mb-8 tracking-tight">Stay connected to the <br/><i class="font-normal italic">Atelier</i>.</h2>
+<p class="font-body text-on-surface-variant text-lg mb-12 max-w-lg mx-auto leading-relaxed">
+                    Be the first to explore new collections, artist collaborations, and exclusive releases.
+                </p>
+<form class="relative max-w-md mx-auto">
+<input class="w-full bg-transparent border-0 border-b border-primary/20 py-4 font-body text-primary focus:ring-0 focus:border-primary placeholder:text-primary/30 transition-all" placeholder="Email Address" type="email"/>
+<button class="absolute right-0 top-1/2 -translate-y-1/2 font-label text-xs tracking-widest text-primary uppercase py-2 hover:opacity-60 transition-opacity" type="submit">
+                        Join
+                    </button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-zinc-50 dark:bg-emerald-950 w-full pt-24 pb-12 tonal-shift bg-zinc-100 dark:bg-emerald-900/20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-8 max-w-screen-2xl mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="font-serif text-xl font-semibold text-emerald-950 dark:text-emerald-50 mb-8">Atelier Digital</div>
+<p class="font-sans text-sm tracking-wide leading-relaxed text-emerald-900/70 dark:text-emerald-100/70">
+                    A digital destination for curated objects, slow fashion, and the philosophy of refined living.
+                </p>
+</div>
+<div>
+<h4 class="font-label text-xs font-bold tracking-widest uppercase text-emerald-950 dark:text-emerald-50 mb-6">Shop</h4>
+<ul class="space-y-4">
+<li><a class="font-sans text-sm tracking-wide leading-relaxed text-emerald-900/70 dark:text-emerald-100/70 hover:underline decoration-emerald-900/30 underline-offset-4" href="#">Collections</a></li>
+<li><a class="font-sans text-sm tracking-wide leading-relaxed text-emerald-900/70 dark:text-emerald-100/70 hover:underline decoration-emerald-900/30 underline-offset-4" href="#">New Arrivals</a></li>
+<li><a class="font-sans text-sm tracking-wide leading-relaxed text-emerald-900/70 dark:text-emerald-100/70 hover:underline decoration-emerald-900/30 underline-offset-4" href="#">Archive</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label text-xs font-bold tracking-widest uppercase text-emerald-950 dark:text-emerald-50 mb-6">Service</h4>
+<ul class="space-y-4">
+<li><a class="font-sans text-sm tracking-wide leading-relaxed text-emerald-900/70 dark:text-emerald-100/70 hover:underline decoration-emerald-900/30 underline-offset-4" href="#">Sustainability</a></li>
+<li><a class="font-sans text-sm tracking-wide leading-relaxed text-emerald-900/70 dark:text-emerald-100/70 hover:underline decoration-emerald-900/30 underline-offset-4" href="#">Shipping</a></li>
+<li><a class="font-sans text-sm tracking-wide leading-relaxed text-emerald-900/70 dark:text-emerald-100/70 hover:underline decoration-emerald-900/30 underline-offset-4" href="#">Returns</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label text-xs font-bold tracking-widest uppercase text-emerald-950 dark:text-emerald-50 mb-6">Legal</h4>
+<ul class="space-y-4">
+<li><a class="font-sans text-sm tracking-wide leading-relaxed text-emerald-900/70 dark:text-emerald-100/70 hover:underline decoration-emerald-900/30 underline-offset-4" href="#">Privacy Policy</a></li>
+<li><a class="font-sans text-sm tracking-wide leading-relaxed text-emerald-900/70 dark:text-emerald-100/70 hover:underline decoration-emerald-900/30 underline-offset-4" href="#">Terms of Service</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-screen-2xl mx-auto px-8 mt-24 flex flex-col md:flex-row justify-between items-center pt-8 border-t border-emerald-950/5 dark:border-emerald-50/5">
+<p class="font-sans text-sm tracking-wide leading-relaxed text-emerald-900/70 dark:text-emerald-100/70 opacity-80 transition-opacity">
+                © 2024 Atelier Digital. All rights reserved.
+            </p>
+<div class="flex space-x-8 mt-6 md:mt-0">
+<a class="text-emerald-950 dark:text-emerald-50 opacity-50 hover:opacity-100 transition-opacity" href="#"><span class="material-symbols-outlined text-[20px]">public</span></a>
+<a class="text-emerald-950 dark:text-emerald-50 opacity-50 hover:opacity-100 transition-opacity" href="#"><span class="material-symbols-outlined text-[20px]">mail</span></a>
+</div>
+</div>
+</footer>
+</body></html>

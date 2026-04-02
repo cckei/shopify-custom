@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Atelier | Product Detail</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;600;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "outline": "#727876",
+              "surface-tint": "#49645f",
+              "on-secondary-container": "#636262",
+              "inverse-primary": "#b0cdc6",
+              "secondary-fixed-dim": "#c7c6c6",
+              "inverse-surface": "#2f3130",
+              "background": "#f9f9f7",
+              "primary": "#001411",
+              "error": "#ba1a1a",
+              "on-secondary-fixed-variant": "#464747",
+              "surface-container": "#eeeeec",
+              "tertiary-fixed": "#ffdbd0",
+              "on-primary-fixed-variant": "#314c47",
+              "on-primary-fixed": "#04201c",
+              "tertiary": "#1f0b05",
+              "surface-bright": "#f9f9f7",
+              "error-container": "#ffdad6",
+              "on-error-container": "#93000a",
+              "on-tertiary-fixed": "#2c150e",
+              "tertiary-fixed-dim": "#e8bdb0",
+              "surface": "#f9f9f7",
+              "surface-dim": "#dadad8",
+              "surface-variant": "#e2e3e1",
+              "surface-container-low": "#f4f4f2",
+              "on-secondary-fixed": "#1b1c1c",
+              "primary-fixed-dim": "#b0cdc6",
+              "primary-fixed": "#cbe9e2",
+              "on-background": "#1a1c1b",
+              "secondary-container": "#e1dfdf",
+              "on-surface-variant": "#414846",
+              "on-tertiary-fixed-variant": "#5e4036",
+              "primary-container": "#0f2a26",
+              "on-error": "#ffffff",
+              "on-secondary": "#ffffff",
+              "on-tertiary": "#ffffff",
+              "secondary": "#5e5e5e",
+              "surface-container-lowest": "#ffffff",
+              "on-surface": "#1a1c1b",
+              "tertiary-container": "#381f17",
+              "on-tertiary-container": "#aa8479",
+              "on-primary-container": "#77928d",
+              "on-primary": "#ffffff",
+              "outline-variant": "#c1c8c5",
+              "surface-container-high": "#e8e8e6",
+              "secondary-fixed": "#e4e2e2",
+              "inverse-on-surface": "#f1f1ef",
+              "surface-container-highest": "#e2e3e1"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        font-family: 'Manrope', sans-serif;
+        background-color: #f9f9f7;
+        color: #1a1c1b;
+      }
+      .glass-nav {
+        background: rgba(255, 255, 255, 0.8);
+        backdrop-filter: blur(12px);
+      }
+      .custom-scrollbar::-webkit-scrollbar {
+        width: 4px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb {
+        background: #001411;
+        border-radius: 10px;
+      }
+    </style>
+</head>
+<body class="bg-background text-on-background">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-emerald-950/80 backdrop-blur-xl shadow-[0_20px_40px_rgba(0,20,17,0.06)]">
+<div class="flex justify-between items-center px-8 py-6 w-full max-auto max-w-screen-2xl mx-auto">
+<div class="font-serif text-2xl font-bold tracking-tighter text-emerald-950 dark:text-emerald-50">Atelier</div>
+<div class="hidden md:flex items-center space-gap-8 gap-x-10 font-serif tracking-tight text-lg text-emerald-950/60 dark:text-emerald-50/60">
+<a class="text-emerald-950 dark:text-emerald-50 hover:opacity-80 transition-all duration-300" href="#">Collections</a>
+<a class="text-emerald-950/60 dark:text-emerald-50/60 hover:text-emerald-950 dark:hover:text-emerald-50 transition-colors" href="#">New Arrivals</a>
+<a class="text-emerald-950/60 dark:text-emerald-50/60 hover:text-emerald-950 dark:hover:text-emerald-50 transition-colors" href="#">Archive</a>
+<a class="text-emerald-950/60 dark:text-emerald-50/60 hover:text-emerald-950 dark:hover:text-emerald-50 transition-colors" href="#">Journal</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="hover:opacity-80 transition-all duration-300">
+<span class="material-symbols-outlined text-emerald-950 dark:text-emerald-50">shopping_bag</span>
+</button>
+<button class="hover:opacity-80 transition-all duration-300">
+<span class="material-symbols-outlined text-emerald-950 dark:text-emerald-50">person</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-24">
+<!-- Product Hero Section (Asymmetric Layout) -->
+<section class="max-w-screen-2xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-12 gap-16">
+<!-- Gallery Grid -->
+<div class="lg:col-span-7 grid grid-cols-2 gap-4">
+<div class="col-span-2 aspect-[4/5] overflow-hidden bg-surface-container-low rounded-lg relative group cursor-zoom-in">
+<img alt="Sculptural lounge chair" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close-up of a minimalist sculptural lounge chair with ivory bouclé fabric in a sun-drenched architectural space with soft shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlTXBYEJfaI4rHxCbeEhit0b6v3dAPdBU0M8SkLB2skShJvV0cNuA-0rC6FlI-h0A3oGTzXLQO6t3QOKTBBDW08795u-7bGwXL_0CkY4nWbck1hYB08s5L2pfPR4MK0pCF1RalcxQqiz0OMHsdpksqkVehipCRFAZrN-SYcBOfzT-7grdCLKrv6QXPo18THJi-XzRvA3ZADu7TK7EEDDI3klbMkhzvQvC3zTkRjHvQ9VxBi0BDKYgNRutEw3zlV7UrtzMyAmtwzw"/>
+<div class="absolute top-4 right-4 bg-white/20 backdrop-blur-md p-2 rounded-full">
+<span class="material-symbols-outlined text-primary">zoom_in</span>
+</div>
+</div>
+<div class="aspect-square overflow-hidden bg-surface-container-low rounded-lg">
+<img alt="Fabric detail" class="w-full h-full object-cover" data-alt="Macro photography of high-quality ivory bouclé fabric texture showing intricate weaving and soft tactile fibers in neutral lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoXzyPv_gAr3JbimOrbazvr1am9N2Gbk9v4jsR2Pi42qHdd96FPQ4rh9PBh4cZFn-rmQ4DCbaoTkYLqxxYoPIQHUly2C0vdcs5f3tiLjwOlD2sK3GON_nA7vGnBglRfLs53Ja_khorEfjNQMGO43AtL-CcYjAQsGCF0rPpgTMcxVr8l20RAcrZsKdSOK0tEhG3SqYs2LkGDn8GfWooN_v2CrsWyg54wCZ3YbRs2dANSuNHBPRJPA6yJFjSYQunUV9U9N8s5yqOoA"/>
+</div>
+<div class="aspect-square overflow-hidden bg-surface-container-low rounded-lg">
+<img alt="Profile view" class="w-full h-full object-cover" data-alt="Side profile view of a designer chair showing elegant wooden frame curves and seamless joinery against a soft beige background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_R7_bVIQBOWWaPssUR7W137vMIDdPCU-MWKdt7DRi9SlMniIcNhDoQUcgNLBfZ7-LSOgXUFfZ7NhaPJPpCUfFY6QXGpl2kfUmoU9l2sT5LNsc4LQipq2LhF_E6Eu8yhWNCQjCJi7LuCSyTMoD3IJPkJHRXD-1FoIXiu3JyNukhpQ9EXYy0rVd_aBWVG8t1C2lpp9JHiiHMG8LGOITFjtaDqAABPoE4g1rkemrl3OwC7939Ln4TpJ3hihmE3WlvSiCdersaJhNVw"/>
+</div>
+</div>
+<!-- Product Info Sticky -->
+<div class="lg:col-span-5 lg:sticky lg:top-32 h-fit space-y-10">
+<div class="space-y-4">
+<span class="font-label text-xs tracking-widest text-on-surface-variant/70 uppercase">Atelier Collection — 01</span>
+<h1 class="font-headline text-5xl md:text-6xl font-bold tracking-tighter leading-none text-primary">The Ethereal Lounge</h1>
+<div class="flex items-center gap-4">
+<p class="font-label text-2xl text-primary">$2,850.00</p>
+<span class="px-2 py-1 bg-surface-container-highest text-[10px] font-bold tracking-widest uppercase rounded">In Stock</span>
+</div>
+</div>
+<div class="space-y-6">
+<p class="font-body text-lg leading-relaxed text-on-surface-variant">
+                        A masterclass in organic form and tactile luxury. Hand-crafted in our Copenhagen studio, the Ethereal Lounge merges structural integrity with an almost weightless aesthetic.
+                    </p>
+<!-- Options -->
+<div class="space-y-4">
+<p class="font-label text-xs font-bold tracking-widest uppercase">Finish</p>
+<div class="flex gap-3">
+<button class="w-10 h-10 rounded-full border-2 border-primary bg-[#F5F5F0] ring-offset-2 ring-1 ring-transparent hover:ring-primary/20 transition-all"></button>
+<button class="w-10 h-10 rounded-full border border-outline-variant bg-[#1A1A1A] hover:scale-105 transition-transform"></button>
+<button class="w-10 h-10 rounded-full border border-outline-variant bg-[#4A3728] hover:scale-105 transition-transform"></button>
+</div>
+</div>
+</div>
+<div class="space-y-4 pt-6">
+<button class="w-full py-6 bg-gradient-to-r from-primary to-primary-container text-on-primary font-label text-sm font-bold tracking-widest uppercase rounded-lg shadow-lg hover:-translate-y-1 transition-all duration-300">
+                        Add to Cart
+                    </button>
+<button class="w-full py-4 border border-outline-variant/30 text-primary font-label text-sm font-bold tracking-widest uppercase rounded-lg hover:bg-surface-container-low transition-colors">
+                        Book a Private Viewing
+                    </button>
+</div>
+<!-- Specs Accordion (Simulated) -->
+<div class="border-t border-outline-variant/15 pt-8 space-y-6">
+<div class="flex justify-between items-center cursor-pointer group">
+<span class="font-label text-sm font-bold tracking-widest uppercase">Dimensions &amp; Weight</span>
+<span class="material-symbols-outlined text-sm">add</span>
+</div>
+<div class="flex justify-between items-center cursor-pointer group">
+<span class="font-label text-sm font-bold tracking-widest uppercase">Shipping &amp; White Glove Delivery</span>
+<span class="material-symbols-outlined text-sm">add</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Product Story / Details -->
+<section class="mt-32 bg-surface-container-low py-32">
+<div class="max-w-screen-2xl mx-auto px-8 grid grid-cols-1 md:grid-cols-2 gap-24 items-center">
+<div class="space-y-8">
+<h2 class="font-headline text-4xl font-bold tracking-tight text-primary">Crafted for Longevity</h2>
+<div class="font-body text-lg leading-relaxed text-on-surface-variant space-y-6">
+<p>Each piece is numbered and signed by the lead artisan. We utilize sustainably sourced solid white oak and hand-woven bouclé from the finest mills in Italy.</p>
+<p>Our design philosophy rejects the disposable nature of modern furniture. The Ethereal Lounge is built with traditional mortise and tenon joinery, ensuring it remains a centerpiece for generations.</p>
+</div>
+<div class="grid grid-cols-2 gap-8 pt-8">
+<div>
+<p class="font-headline text-2xl text-primary">0%</p>
+<p class="font-label text-xs tracking-widest uppercase text-on-surface-variant/60">Synthetic Fillings</p>
+</div>
+<div>
+<p class="font-headline text-2xl text-primary">120</p>
+<p class="font-label text-xs tracking-widest uppercase text-on-surface-variant/60">Hours per piece</p>
+</div>
+</div>
+</div>
+<div class="relative aspect-square">
+<img alt="Craftsmanship" class="w-full h-full object-cover rounded-lg shadow-2xl" data-alt="Hands of a master woodworker meticulously carving a smooth wooden joint with a traditional chisel in a dust-filled light-filled workshop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRJPrBSqSSMZikfS20ZZZIdmA_q_AWcb0LPXA0J2t6wzs3K4oyyzf1Ng94BZ4Z0206LWm0mOfI_m7Lw_6lu2XTaOiWyWq3XtRNSY-T0uac_eMYHhaQZtwu9NmvKzkNA4YD5X-3AFTaQJ6gm1WSfLsVbVc3jqV9OkafQPvr6SMS5cqzUL-izj-c0RuYjUvNCtCwhIJSHsB_DZFZxLe8WkDfLiLrya0w7DGYkiLeR5L9G7QJ0VSUzfM8oT1ZPbFG4F0hPZ_V-9C82A"/>
+</div>
+</div>
+</section>
+<!-- Customer Reviews (Editorial Style) -->
+<section class="max-w-screen-2xl mx-auto px-8 py-32">
+<div class="flex justify-between items-end mb-16">
+<div class="space-y-2">
+<h2 class="font-headline text-4xl font-bold tracking-tight text-primary">The Collective Voice</h2>
+<div class="flex items-center gap-2">
+<div class="flex text-primary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label text-xs tracking-widest uppercase text-on-surface-variant/70">4.9 Average — 128 Reviews</span>
+</div>
+</div>
+<button class="font-label text-xs font-bold tracking-widest uppercase border-b-2 border-primary pb-1">Write a review</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<!-- Review 1 -->
+<div class="space-y-6">
+<p class="font-headline text-xl italic leading-snug">"An absolute architectural masterpiece. It's more of a sculpture than a chair."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center font-bold text-xs">EJ</div>
+<div>
+<p class="font-label text-xs font-bold uppercase tracking-widest">Elena J.</p>
+<p class="font-label text-[10px] text-on-surface-variant/60 uppercase">Verified Purchase — London</p>
+</div>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="space-y-6">
+<p class="font-headline text-xl italic leading-snug">"The texture of the fabric is unparalleled. It brings a warmth to my minimalist living room."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center font-bold text-xs">MK</div>
+<div>
+<p class="font-label text-xs font-bold uppercase tracking-widest">Marcus K.</p>
+<p class="font-label text-[10px] text-on-surface-variant/60 uppercase">Verified Purchase — Berlin</p>
+</div>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="space-y-6">
+<p class="font-headline text-xl italic leading-snug">"Worth the wait. The shipping was impeccable and the piece exceeded my expectations."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center font-bold text-xs">SL</div>
+<div>
+<p class="font-label text-xs font-bold uppercase tracking-widest">Sarah L.</p>
+<p class="font-label text-[10px] text-on-surface-variant/60 uppercase">Verified Purchase — New York</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Related Products (Horizontal Scroll) -->
+<section class="bg-surface-container-low/50 py-32">
+<div class="max-w-screen-2xl mx-auto px-8">
+<div class="flex justify-between items-center mb-12">
+<h2 class="font-headline text-3xl font-bold tracking-tight text-primary">Complete the Space</h2>
+<div class="flex gap-4">
+<button class="p-2 border border-outline-variant/30 rounded-full hover:bg-white transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button class="p-2 border border-outline-variant/30 rounded-full hover:bg-white transition-colors">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="flex gap-8 overflow-x-auto pb-8 custom-scrollbar snap-x">
+<!-- Product Card 1 -->
+<div class="min-w-[320px] max-w-[400px] snap-start group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden rounded-lg bg-surface-container-lowest p-3">
+<img class="w-full h-full object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-500" data-alt="Minimalist marble side table with clean geometric lines on a soft beige studio background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAt1nHI3dzuJlNJ_zqJE_tUR2FNZkfkIsik1RfZcUU1NlZEaWNQNDjImIAJFJMRmdgx3rxNzNFhxUnRj7kQUAPC256h7AE62C0D-4mcsTPfK9RL4GH89bXhdqK1oYr7WEd_pbcNqlqvB4NroySYRzJ_875NS5hNL5d-QZTkddXbVcMbBaEPaQyLNb2omJsMEIhP5wW2NqcBljdVvLlFpai_r_HqWBpTqC--hUWbGkwQG_kAyk4gLXH2ySdeRkElWOPNp0sGT7f89g"/>
+</div>
+<div class="mt-6 flex justify-between items-start">
+<div class="space-y-1">
+<h3 class="title-md font-body font-semibold">Boreas Marble Plinth</h3>
+<p class="label-md text-xs text-on-surface-variant/70 uppercase tracking-widest">Furniture</p>
+</div>
+<p class="label-md font-bold">$1,200</p>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="min-w-[320px] max-w-[400px] snap-start group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden rounded-lg bg-surface-container-lowest p-3">
+<img class="w-full h-full object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-500" data-alt="Contemporary brass floor lamp with a sculptural arch and linen shade in a modern neutral interior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtkxymDiyT9rMNCtzmIjneYQrE757nHC4nueqndNBmSzCIiuE76Y4jTeoltUAXqKme4lYqRL6D-t1w7sWGpVXChm0j6rXzphlcWflYTmcosAU15u3k-_72SaJREi0I4UaNEuorjyed4irR6CCVlP-nrqWTtTUVlgfxJ6u5t5XSUGHeInILXJz9QrAfCfkXtv0SwhRafAoc-i75u92LUY_h3z8czZ28rN4TXnE_e2T1xS-AvCrf4-r5MBung1u-JwgiD0mvG4NVyg"/>
+</div>
+<div class="mt-6 flex justify-between items-start">
+<div class="space-y-1">
+<h3 class="title-md font-body font-semibold">Lucent Arch Lamp</h3>
+<p class="label-md text-xs text-on-surface-variant/70 uppercase tracking-widest">Lighting</p>
+</div>
+<p class="label-md font-bold">$850</p>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="min-w-[320px] max-w-[400px] snap-start group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden rounded-lg bg-surface-container-lowest p-3">
+<img class="w-full h-full object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-500" data-alt="Handcrafted ceramic vase with organic irregular shape and matte charcoal finish on a wooden ledge" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqWOaMmDo4frEPPlb8oT8hYPzn2zqHPmClT_O3Y3ErOshgzBw0ZsJvh_rAul_fqi7d61Sli1_mddg-rC8-BauVyYldgFnjjOIa8bMeyTeir8GIdWFvgtWwSYbYv7lylgZoYka3fM3b8a149z6h1tLwrWuI2Y9T0ck0nJWwZ5NkqkACe808DnvYMvZiPWwUxMzyA1wPdpK9rkzLkcwgapon7idw3vHUSHk3BIEyTA2l7ko7Imo8nDuKX6pcJCww6l6A8cbZ1LZM1A"/>
+</div>
+<div class="mt-6 flex justify-between items-start">
+<div class="space-y-1">
+<h3 class="title-md font-body font-semibold">Tidal Ceramic Vessel</h3>
+<p class="label-md text-xs text-on-surface-variant/70 uppercase tracking-widest">Decor</p>
+</div>
+<p class="label-md font-bold">$320</p>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="min-w-[320px] max-w-[400px] snap-start group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden rounded-lg bg-surface-container-lowest p-3">
+<img class="w-full h-full object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-500" data-alt="Textured heavy-knit wool throw blanket draped over a neutral chair in soft evening light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdLFHaS23p3dxH35pqCyW8Ec64SeYnG-uVvYyxJC--6e4wNeXE0KQHzQwmkjdLyNdfogJczPQatKASynYCofQjyXZacISz7eHXhOvvjzIV9oYVSQsx7zXrvVPzNgVg3Lav7LzRI45VRvyehMwWlA9T3ugp_jXnSV_fQWlxmyz0SEVCbh67n9yBOKFmh99Bb7z40lWCYefOob76265VM1nd6JK0-kDbTjUwDrEmXR_m-T6kPlMAwiaGRwX72SHXfO-D0ke6xVNHZw"/>
+</div>
+<div class="mt-6 flex justify-between items-start">
+<div class="space-y-1">
+<h3 class="title-md font-body font-semibold">Alpine Wool Throw</h3>
+<p class="label-md text-xs text-on-surface-variant/70 uppercase tracking-widest">Textiles</p>
+</div>
+<p class="label-md font-bold">$450</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full pt-24 pb-12 bg-zinc-50 dark:bg-emerald-950">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-8 max-w-screen-2xl mx-auto">
+<div class="space-y-6">
+<div class="font-serif text-xl font-semibold text-emerald-950 dark:text-emerald-50">Atelier</div>
+<p class="font-sans text-sm tracking-wide leading-relaxed text-emerald-900/70 dark:text-emerald-100/70">
+                    Curating a world of quiet luxury and intentional design. From our studio to your home.
+                </p>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label text-xs font-bold uppercase tracking-widest text-emerald-950 dark:text-emerald-50">Shop</span>
+<a class="font-sans text-sm tracking-wide leading-relaxed text-emerald-900/70 dark:text-emerald-100/70 hover:underline decoration-emerald-900/30 underline-offset-4" href="#">Collections</a>
+<a class="font-sans text-sm tracking-wide leading-relaxed text-emerald-900/70 dark:text-emerald-100/70 hover:underline decoration-emerald-900/30 underline-offset-4" href="#">New Arrivals</a>
+<a class="font-sans text-sm tracking-wide leading-relaxed text-emerald-900/70 dark:text-emerald-100/70 hover:underline decoration-emerald-900/30 underline-offset-4" href="#">Archive</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label text-xs font-bold uppercase tracking-widest text-emerald-950 dark:text-emerald-50">Support</span>
+<a class="font-sans text-sm tracking-wide leading-relaxed text-emerald-900/70 dark:text-emerald-100/70 hover:underline decoration-emerald-900/30 underline-offset-4" href="#">Sustainability</a>
+<a class="font-sans text-sm tracking-wide leading-relaxed text-emerald-900/70 dark:text-emerald-100/70 hover:underline decoration-emerald-900/30 underline-offset-4" href="#">Shipping</a>
+<a class="font-sans text-sm tracking-wide leading-relaxed text-emerald-900/70 dark:text-emerald-100/70 hover:underline decoration-emerald-900/30 underline-offset-4" href="#">Returns</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label text-xs font-bold uppercase tracking-widest text-emerald-950 dark:text-emerald-50">Newsletter</span>
+<div class="relative">
+<input class="w-full bg-transparent border-b border-emerald-900/20 focus:border-emerald-900 py-2 text-sm outline-none" placeholder="Your email address" type="email"/>
+<button class="absolute right-0 bottom-2">
+<span class="material-symbols-outlined text-sm">east</span>
+</button>
+</div>
+</div>
+</div>
+<div class="mt-24 px-8 max-w-screen-2xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8 border-t border-emerald-900/10 pt-12">
+<p class="font-sans text-sm tracking-wide leading-relaxed text-emerald-900/70 dark:text-emerald-100/70">© 2024 Atelier Digital. All rights reserved.</p>
+<div class="flex gap-8">
+<a class="font-sans text-sm tracking-wide leading-relaxed text-emerald-900/70 dark:text-emerald-100/70 hover:underline" href="#">Privacy Policy</a>
+<a class="font-sans text-sm tracking-wide leading-relaxed text-emerald-900/70 dark:text-emerald-100/70 hover:underline" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+</body></html>
