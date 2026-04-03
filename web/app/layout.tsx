@@ -23,8 +23,8 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   const settings = await getSiteSettings().catch(() => null)
 
   return (
-    <html lang="en" className={`${italiana.variable} ${notoSerif.variable} ${manrope.variable}`}>
-      <body className="bg-background text-on-background antialiased">
+    <html lang="en" className={`${italiana.variable} ${notoSerif.variable} ${manrope.variable}`} suppressHydrationWarning>
+      <body className="bg-background text-on-background antialiased" suppressHydrationWarning>
         <CartProvider>
           <Header settings={settings} />
           <main className="min-h-screen">{children}</main>
